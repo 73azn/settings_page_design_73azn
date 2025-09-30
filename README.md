@@ -4,7 +4,7 @@ This is a Flutter project that demonstrates the implementation of a functional s
 
 ## 📸 Final App Screenshot
 
-*comming soon..*
+![demo live](assets/screen-20250930-075327.gif)
 
 ## ✅ Features Implemented
 
