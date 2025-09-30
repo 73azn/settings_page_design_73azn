@@ -1,42 +1,52 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/eiu93Ci3)
 # Settings Page Design 🔧
 
-![Settings Page UI](https://paper-attachments.dropboxusercontent.com/s_2F3894880D40D320539F87F0F36E15318FE6DF5B06AB0EA625E803CA8C544CF3_1734423049443_image.png)
+This is a Flutter project that demonstrates the implementation of a functional settings page. The page allows users to switch between light and dark themes and change the application's language between English and Arabic. User preferences are saved locally on the device for a persistent experience.
 
----
+## 📸 Final App Screenshot
 
-## 📌 Objective
-Design and implement a **Settings Page** for a mobile application with the following features:
+*comming soon..*
 
----
+## ✅ Features Implemented
 
-## ✅ Requirements
+This application meets all the required objectives:
 
-1. **Change Theme Section**
-   - Add a toggle switch for switching between **Light Mode** and **Dark Mode**.
-   - Display a label titled **"Theme"** with icons for:
-     - 🌞 (Light Mode)
-     - 🌙 (Dark Mode).
-   - Save the user’s selection using **SharedPreferences**.
+* **Theme Management:**
+  * A "Theme" section with a toggle switch to alternate between Light and Dark modes.
+  * Includes 🌞 (Light Mode) and 🌙 (Dark Mode) icons for better user experience.
+  * The user's selected theme is saved and reloaded on app startup using the `shared_preferences` package.
 
-2. **Change Language Section**
-   - Add a dropdown menu to select a language.
-   - Label it as **"Language"** with the following options:
-     - English (default).
-     - Arabic.
+* **Language Localization:**
+  * A "Language" section with a dropdown menu to switch the app's language.
+  * Supports two languages: English (en) and Arabic (ar).
+  * Utilizes the `easy_localization` package to manage app-wide translations.
 
----
+## 🛠️ Technologies & Packages Used
 
-## 💻 GitHub Submission Guidelines
-- Ensure your pull request includes a **well-structured README.md** file.  
-- The README should include a **screenshot of your app**.  
+* **[Flutter](https://flutter.dev/) & [Dart](https://dart.dev/)**
+* **[easy_localization](https://pub.dev/packages/easy_localization)**: For internationalization and language switching.
+* **[shared_preferences](https://pub.dev/packages/shared_preferences)**: For persisting the theme choice locally.
+* **[animated_theme_switcher](https://pub.dev/packages/animated_theme_switcher)**: To manage and apply themes across the application.
 
----
+## 🚀 Getting Started
 
-## ⏰ Deadline
-Your project must be submitted by 30-9 before 10:00 AM**.
+To run this project locally, follow these steps:
 
----
+1.  **Clone the repository:**
+    ```sh
+    git clone https://github.com/Camp-management/settings-page-design-73azn
+    ```
 
-## ✨ Reminder
-> _Have fun while learning and coding!_ 🚀
+2.  **Navigate to the project directory:**
+    ```sh
+    cd settings_page_design
+    ```
+
+3.  **Install the dependencies:**
+    ```sh
+    flutter pub get
+    ```
+
+4.  **Run the app:**
+    ```sh
+    flutter run
+    ```
